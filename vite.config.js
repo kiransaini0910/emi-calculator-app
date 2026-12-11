@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/emi-calculator-app/',
+  base: process.env.VERCEL ? '/' : '/emi-calculator-app/',
 })
